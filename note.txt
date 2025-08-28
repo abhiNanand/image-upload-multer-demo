@@ -1,0 +1,5 @@
+we had send image location and giving src=http://localhost3000${image} to show in frontend.
+If we we want to directly do it src={image}
+we had to do this.
+const files = req.files as Express.Multer.File[];
+const images = files.map(file => `http://localhost:3000/uploads/${file.filename}`);
